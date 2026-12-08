@@ -13,7 +13,7 @@
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="preload" href="vendor/onest/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=1.3.1">
+<link rel="stylesheet" href="styles.css?v=1.4.0">
 </head>
 <body>
 <div class="jh-frame jh-theme-light" id="frame">
@@ -236,8 +236,12 @@
         <label for="lnQty">Quantity <span id="lnUnit"></span></label>
         <input id="lnQty" class="num" type="number" inputmode="decimal" min="0" step="any" enterkeyhint="done">
         <div class="qchips" id="lnChips">
-          <button type="button" data-q="0.25">¼</button><button type="button" data-q="0.5">½</button><button type="button" data-q="1">1</button><button type="button" data-q="1.5">1½</button><button type="button" data-q="2">2</button><button type="button" data-q="3">3</button><button type="button" data-q="5">5</button><button type="button" data-q="10">10</button>
         </div>
+      </div>
+      <div class="field">
+        <span>Measure in</span>
+        <div class="qchips units" id="lnUnits" role="radiogroup" aria-label="Measure in"></div>
+        <p class="hint" id="lnUnitHint" hidden></p>
       </div>
       <label class="field" for="lnNote">Note
         <input id="lnNote" maxlength="120" placeholder="e.g. ripe ones, small packet" autocomplete="off" enterkeyhint="done">
@@ -471,6 +475,6 @@
   <div class="toast" id="toast" role="status" aria-live="polite"><span id="toastMsg"></span><button type="button" id="toastBtn" hidden></button></div>
 </div>
 <noscript><p style="padding:2em;text-align:center">Jhola needs JavaScript turned on.</p></noscript>
-<script src="app.js?v=1.3.1"></script>
+<script src="app.js?v=1.4.0"></script>
 </body>
 </html>
